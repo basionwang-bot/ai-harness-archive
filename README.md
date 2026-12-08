@@ -11,7 +11,7 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
 | **Pi Agent Toolkit** (`pi`) | [`earendil-works/pi`](https://github.com/earendil-works/pi) | `MIT` | `v1.8.0` | [`867444aa64`](https://github.com/earendil-works/pi/commit/867444aa64f64a5dd69efe74a620530fa5fd37ea) | 1 | [`pi-v1.8.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.8.0) |
 | **OpenAI Codex CLI** (`codex`) | [`openai/codex`](https://github.com/openai/codex) | `Apache-2.0` | `v0.174.0` | [`2d42293d1d`](https://github.com/openai/codex/commit/2d42293d1d32079068f1e4ed8aa70fdbf146ec01) | 1 | [`codex-v0.174.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/codex-v0.174.0) |
-| **Google Gemini CLI** (`gemini-cli`) | [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli) | `Apache-2.0` | _pending_ | — | 0 | — |
+| **Google Gemini CLI** (`gemini-cli`) | [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli) | `Apache-2.0` | `v0.72.1` | [`dd310c7b1f`](https://github.com/google-gemini/gemini-cli/commit/dd310c7b1f60504c2e0776a1775379747937b52d) | 1 | [`gemini-cli-v0.72.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/gemini-cli-v0.72.1) |
 | **OpenCode** (`opencode`) | [`anomalyco/opencode`](https://github.com/anomalyco/opencode) | `MIT` | _pending_ | — | 0 | — |
 | **Kimi Code CLI** (`kimi-code`) | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | `MIT` | _pending_ | — | 0 | — |
 | **Qwen Code** (`qwen-code`) | [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | `Apache-2.0` | _pending_ | — | 0 | — |
@@ -20,6 +20,7 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 
 | Harness | Version | Upstream Tag | Commit Date | Source Archive | Release |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `gemini-cli` | `v0.72.1` | `v0.72.1` | 2026-12-07 | 22.25 MB + 1 npm | [`gemini-cli-v0.72.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/gemini-cli-v0.72.1) |
 | `codex` | `v0.174.0` | `rust-v0.174.0` | 2026-12-03 | 20.24 MB + 1 npm | [`codex-v0.174.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/codex-v0.174.0) |
 | `pi` | `v1.8.0` | `v1.8.0` | 2026-12-03 | 20.71 MB + 4 npm | [`pi-v1.8.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.8.0) |
 <!-- CATALOG_END -->
