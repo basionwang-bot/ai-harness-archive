@@ -1,0 +1,75 @@
+{
+  "harnesses": [
+    {
+      "id": "pi",
+      "name": "Pi Agent Toolkit",
+      "vendor": "Earendil / Mario Zechner",
+      "upstreamRepo": "earendil-works/pi",
+      "license": "MIT",
+      "tagRegex": "^v(\\d+\\.\\d+\\.\\d+)$",
+      "npmPackages": [
+        "@earendil-works/pi-agent-core",
+        "@earendil-works/pi-ai",
+        "@earendil-works/pi-telemetry",
+        "@earendil-works/pi-schema"
+      ],
+      "notes": "Minimalist TypeScript agent loop + unified multi-provider LLM API (core harness used by Mosen)."
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "upstreamRepo": "openai/codex",
+      "license": "Apache-2.0",
+      "tagRegex": "^rust-v(\\d+\\.\\d+\\.\\d+)$",
+      "npmPackages": [
+        "@openai/codex"
+      ],
+      "notes": "OpenAI official open-source Rust coding agent harness and sandboxed execution CLI."
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Google Gemini CLI",
+      "vendor": "Google",
+      "upstreamRepo": "google-gemini/gemini-cli",
+      "license": "Apache-2.0",
+      "tagRegex": "^v(\\d+\\.\\d+\\.\\d+)$",
+      "npmPackages": [
+        "@google/gemini-cli"
+      ],
+      "notes": "Google official open-source TypeScript agent harness with long-context and MCP tooling."
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "vendor": "Anomaly / OpenCode",
+      "upstreamRepo": "anomalyco/opencode",
+      "license": "MIT",
+      "tagRegex": "^v(\\d+\\.\\d+\\.\\d+)$",
+      "npmPackages": [],
+      "notes": "Leading open-source Claude-Code-style multi-model terminal coding agent harness."
+    },
+    {
+      "id": "kimi-code",
+      "name": "Kimi Code CLI",
+      "vendor": "Moonshot AI",
+      "upstreamRepo": "MoonshotAI/kimi-code",
+      "license": "MIT",
+      "tagRegex": "^@moonshot-ai/kimi-code@(\\d+\\.\\d+\\.\\d+)$",
+      "npmPackages": [],
+      "notes": "Moonshot AI official open-source Kimi Code agent harness."
+    },
+    {
+      "id": "qwen-code",
+      "name": "Qwen Code",
+      "vendor": "Alibaba Qwen",
+      "upstreamRepo": "QwenLM/qwen-code",
+      "license": "Apache-2.0",
+      "tagRegex": "^v(\\d+\\.\\d+\\.\\d+)$",
+      "npmPackages": [
+        "@qwen-code/qwen-code"
+      ],
+      "notes": "Alibaba Qwen official open-source coding agent harness."
+    }
+  ]
+}

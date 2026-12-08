@@ -1,0 +1,67 @@
+name: Archive Open-Source AI Harnesses
+
+on:
+  schedule:
+    # Daily at 03:30 UTC (11:30 CST)
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      harness:
+        description: "Which harness to archive"
+        required: false
+        default: "all"
+        type: choice
+        options:
+          - all
+          - pi
+          - codex
+          - gemini-cli
+          - opencode
+          - kimi-code
+          - qwen-code
+      latest_count:
+        description: "Number of latest stable versions per harness to ensure are archived"
+        required: false
+        default: "1"
+        type: string
+      tag:
+        description: "Optional exact upstream tag to backfill (only when a single harness is selected)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-ai-harnesses
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archive repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Archive latest stable harness generations
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ARGS=(--harness "${{ inputs.harness || 'all' }}" --latest "${{ inputs.latest_count || '1' }}")
+          if [ -n "${{ inputs.tag }}" ]; then
+            ARGS=(--harness "${{ inputs.harness }}" --tag "${{ inputs.tag }}")
+          fi
+          node scripts/archive-harnesses.mjs "${ARGS[@]}"
