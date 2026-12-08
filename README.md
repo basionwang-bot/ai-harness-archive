@@ -7,7 +7,20 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 ## Tracked Harnesses
 
 <!-- CATALOG_START -->
-_Archival catalog pending initial workflow run._
+| Harness | Upstream | License | Latest Archived | Commit | Generations | Latest Release |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- |
+| **Pi Agent Toolkit** (`pi`) | [`earendil-works/pi`](https://github.com/earendil-works/pi) | `MIT` | `v1.8.0` | [`867444aa64`](https://github.com/earendil-works/pi/commit/867444aa64f64a5dd69efe74a620530fa5fd37ea) | 1 | [`pi-v1.8.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.8.0) |
+| **OpenAI Codex CLI** (`codex`) | [`openai/codex`](https://github.com/openai/codex) | `Apache-2.0` | _pending_ | — | 0 | — |
+| **Google Gemini CLI** (`gemini-cli`) | [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli) | `Apache-2.0` | _pending_ | — | 0 | — |
+| **OpenCode** (`opencode`) | [`anomalyco/opencode`](https://github.com/anomalyco/opencode) | `MIT` | _pending_ | — | 0 | — |
+| **Kimi Code CLI** (`kimi-code`) | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | `MIT` | _pending_ | — | 0 | — |
+| **Qwen Code** (`qwen-code`) | [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | `Apache-2.0` | _pending_ | — | 0 | — |
+
+### Recent Archived Generations
+
+| Harness | Version | Upstream Tag | Commit Date | Source Archive | Release |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `pi` | `v1.8.0` | `v1.8.0` | 2026-12-03 | 20.71 MB + 4 npm | [`pi-v1.8.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.8.0) |
 <!-- CATALOG_END -->
 
 ## Why Claude Code Is Not Mirrored Here (Compliance Note)
