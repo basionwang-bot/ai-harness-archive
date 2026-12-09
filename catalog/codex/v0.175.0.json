@@ -1,0 +1,31 @@
+{
+  "harnessId": "codex",
+  "harnessName": "OpenAI Codex CLI",
+  "vendor": "OpenAI",
+  "upstreamRepo": "openai/codex",
+  "upstreamUrl": "https://github.com/openai/codex",
+  "upstreamTag": "rust-v0.175.0",
+  "upstreamReleaseUrl": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+  "license": "Apache-2.0",
+  "version": "0.175.0",
+  "releaseTag": "codex-v0.175.0",
+  "commitSha": "e238de1bcd1053af0d24da373a37391f5dd4df63",
+  "commitDate": "2026-12-08T16:10:34-08:00",
+  "archivedAt": "2026-12-09T17:07:49.175Z",
+  "sourceArchive": {
+    "filename": "codex-v0.175.0-source.tar.gz",
+    "size": 21447416,
+    "sha256": "b612fc06993e030c0203578b0c6bb6817e35d21c4194d42412351d9b759660c3"
+  },
+  "npmPackages": [
+    {
+      "name": "@openai/codex",
+      "version": "0.175.0",
+      "archived": true,
+      "filename": "openai-codex-0.175.0.tgz",
+      "size": 4872,
+      "sha256": "c3529f37c67c273abc9d82f0c96bf745826ff0c81ea461ba220f527f7a41b914",
+      "npmIntegrity": "sha512-sKjmKQxqx9+m5pQGuh1jfEQpr9J2e5mDd12tIeppLpQmNMVOeNBaX/fjUxzMEw5IXtIBod/HMCQxezB2nNn7pw=="
+    }
+  ]
+}
