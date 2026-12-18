@@ -1,0 +1,31 @@
+{
+  "harnessId": "gemini-cli",
+  "harnessName": "Google Gemini CLI",
+  "vendor": "Google",
+  "upstreamRepo": "google-gemini/gemini-cli",
+  "upstreamUrl": "https://github.com/google-gemini/gemini-cli",
+  "upstreamTag": "v0.74.1",
+  "upstreamReleaseUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+  "license": "Apache-2.0",
+  "version": "0.74.1",
+  "releaseTag": "gemini-cli-v0.74.1",
+  "commitSha": "b562fd5bb55fe49ecd85f68a8d96c9e14d81f2a0",
+  "commitDate": "2026-12-17T20:42:00Z",
+  "archivedAt": "2026-12-18T09:56:00.453Z",
+  "sourceArchive": {
+    "filename": "gemini-cli-v0.74.1-source.tar.gz",
+    "size": 23378043,
+    "sha256": "47967ba2d5541422aa632acc39630f209857917c9c760975ec2f175d9e836aca"
+  },
+  "npmPackages": [
+    {
+      "name": "@google/gemini-cli",
+      "version": "0.74.1",
+      "archived": true,
+      "filename": "google-gemini-cli-0.74.1.tgz",
+      "size": 25074423,
+      "sha256": "12d15ca4ec5e94022ef7a82ea18328beb3c785d3cdb5fc1c42504f84bf2ae412",
+      "npmIntegrity": "sha512-QeBEtT+qh/1nqv+MxV6gGlGNzitJ0X5B2cy77vmAz35vlcwxYYGua1H7KsSn38MUsEceL7IqV7Ok/kgoAb/ZJg=="
+    }
+  ]
+}
