@@ -1,0 +1,21 @@
+{
+  "harnessId": "opencode",
+  "harnessName": "OpenCode",
+  "vendor": "Anomaly / OpenCode",
+  "upstreamRepo": "anomalyco/opencode",
+  "upstreamUrl": "https://github.com/anomalyco/opencode",
+  "upstreamTag": "v2.6.3",
+  "upstreamReleaseUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+  "license": "MIT",
+  "version": "2.6.3",
+  "releaseTag": "opencode-v2.6.3",
+  "commitSha": "af61279cc079a90a911258eea4d20790a4ad2ac7",
+  "commitDate": "2026-12-17T19:28:15Z",
+  "archivedAt": "2026-12-18T09:56:26.247Z",
+  "sourceArchive": {
+    "filename": "opencode-v2.6.3-source.tar.gz",
+    "size": 122087205,
+    "sha256": "cc0a7cb03dacd6d7a87fdb13b8b748ec936a2fab608e97e6c8f07fe16caa6679"
+  },
+  "npmPackages": []
+}
