@@ -13,7 +13,7 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 | **OpenAI Codex CLI** (`codex`) | [`openai/codex`](https://github.com/openai/codex) | `Apache-2.0` | `v0.179.0` | [`def35dcf1e`](https://github.com/openai/codex/commit/def35dcf1e9d26e96d542cbe87d9db15d088cb6b) | 8 | [`codex-v0.179.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/codex-v0.179.0) |
 | **Google Gemini CLI** (`gemini-cli`) | [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli) | `Apache-2.0` | `v0.74.1` | [`b562fd5bb5`](https://github.com/google-gemini/gemini-cli/commit/b562fd5bb55fe49ecd85f68a8d96c9e14d81f2a0) | 4 | [`gemini-cli-v0.74.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/gemini-cli-v0.74.1) |
 | **OpenCode** (`opencode`) | [`anomalyco/opencode`](https://github.com/anomalyco/opencode) | `MIT` | `v2.6.7` | [`adc7011828`](https://github.com/anomalyco/opencode/commit/adc701182843aa571988547015c31c3117d3b82f) | 8 | [`opencode-v2.6.7`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/opencode-v2.6.7) |
-| **Kimi Code CLI** (`kimi-code`) | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | `MIT` | `v2.10.1` | [`a0315bcad0`](https://github.com/MoonshotAI/kimi-code/commit/a0315bcad0ffa29985da02296cf2f2f53a1a45b4) | 3 | [`kimi-code-v2.10.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/kimi-code-v2.10.1) |
+| **Kimi Code CLI** (`kimi-code`) | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | `MIT` | `v2.10.2` | [`817e5b32b9`](https://github.com/MoonshotAI/kimi-code/commit/817e5b32b960ccadee1bf0bbd5aea499bd9f4fed) | 4 | [`kimi-code-v2.10.2`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/kimi-code-v2.10.2) |
 | **Qwen Code** (`qwen-code`) | [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | `Apache-2.0` | `v0.30.9` | [`07cb75e1f5`](https://github.com/QwenLM/qwen-code/commit/07cb75e1f5f832789a375628bdbe96a836738a66) | 10 | [`qwen-code-v0.30.9`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/qwen-code-v0.30.9) |
 
 ### Recent Archived Generations
@@ -21,6 +21,7 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 | Harness | Version | Upstream Tag | Commit Date | Source Archive | Release |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `pi` | `v1.11.0` | `v1.11.0` | 2026-12-21 | 28.42 MB + 4 npm | [`pi-v1.11.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.11.0) |
+| `kimi-code` | `v2.10.2` | `@moonshot-ai/kimi-code@2.10.2` | 2026-12-21 | 18.91 MB | [`kimi-code-v2.10.2`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/kimi-code-v2.10.2) |
 | `qwen-code` | `v0.30.9` | `v0.30.9` | 2026-12-20 | 123.36 MB + 1 npm | [`qwen-code-v0.30.9`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/qwen-code-v0.30.9) |
 | `opencode` | `v2.6.7` | `v2.6.7` | 2026-12-20 | 118.18 MB | [`opencode-v2.6.7`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/opencode-v2.6.7) |
 | `opencode` | `v2.6.6` | `v2.6.6` | 2026-12-20 | 117.78 MB | [`opencode-v2.6.6`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/opencode-v2.6.6) |
@@ -49,7 +50,6 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 | `pi` | `v1.9.0` | `v1.9.0` | 2026-12-09 | 20.57 MB + 4 npm | [`pi-v1.9.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.9.0) |
 | `opencode` | `v2.5.1` | `v2.5.1` | 2026-12-09 | 91.45 MB | [`opencode-v2.5.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/opencode-v2.5.1) |
 | `qwen-code` | `v0.29.8` | `v0.29.8` | 2026-12-09 | 108.29 MB | [`qwen-code-v0.29.8`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/qwen-code-v0.29.8) |
-| `opencode` | `v2.5.0` | `v2.5.0` | 2026-12-09 | 91.25 MB | [`opencode-v2.5.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/opencode-v2.5.0) |
 <!-- CATALOG_END -->
 
 ## Why Claude Code Is Not Mirrored Here (Compliance Note)

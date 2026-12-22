@@ -1,0 +1,21 @@
+{
+  "harnessId": "kimi-code",
+  "harnessName": "Kimi Code CLI",
+  "vendor": "Moonshot AI",
+  "upstreamRepo": "MoonshotAI/kimi-code",
+  "upstreamUrl": "https://github.com/MoonshotAI/kimi-code",
+  "upstreamTag": "@moonshot-ai/kimi-code@2.10.2",
+  "upstreamReleaseUrl": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.2",
+  "license": "MIT",
+  "version": "2.10.2",
+  "releaseTag": "kimi-code-v2.10.2",
+  "commitSha": "817e5b32b960ccadee1bf0bbd5aea499bd9f4fed",
+  "commitDate": "2026-12-21T21:39:25+08:00",
+  "archivedAt": "2026-12-22T10:35:08.515Z",
+  "sourceArchive": {
+    "filename": "kimi-code-v2.10.2-source.tar.gz",
+    "size": 19827394,
+    "sha256": "d14f815c64a7c2f865751ae0658dba2d9184121cf7cfd531e08be8385ec4f69c"
+  },
+  "npmPackages": []
+}
