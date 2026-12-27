@@ -13,13 +13,14 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 | **OpenAI Codex CLI** (`codex`) | [`openai/codex`](https://github.com/openai/codex) | `Apache-2.0` | `v0.180.0` | [`cc8ab2ea56`](https://github.com/openai/codex/commit/cc8ab2ea5654c15673ca3095fee461c88429a0c3) | 9 | [`codex-v0.180.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/codex-v0.180.0) |
 | **Google Gemini CLI** (`gemini-cli`) | [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli) | `Apache-2.0` | `v0.74.1` | [`b562fd5bb5`](https://github.com/google-gemini/gemini-cli/commit/b562fd5bb55fe49ecd85f68a8d96c9e14d81f2a0) | 4 | [`gemini-cli-v0.74.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/gemini-cli-v0.74.1) |
 | **OpenCode** (`opencode`) | [`anomalyco/opencode`](https://github.com/anomalyco/opencode) | `MIT` | `v2.6.7` | [`adc7011828`](https://github.com/anomalyco/opencode/commit/adc701182843aa571988547015c31c3117d3b82f) | 8 | [`opencode-v2.6.7`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/opencode-v2.6.7) |
-| **Kimi Code CLI** (`kimi-code`) | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | `MIT` | `v2.11.0` | [`5ee2c92e37`](https://github.com/MoonshotAI/kimi-code/commit/5ee2c92e37516b7cb4dbc3315d1e6de9959caee2) | 5 | [`kimi-code-v2.11.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/kimi-code-v2.11.0) |
+| **Kimi Code CLI** (`kimi-code`) | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | `MIT` | `v2.11.1` | [`bb7aaadbc5`](https://github.com/MoonshotAI/kimi-code/commit/bb7aaadbc5bc666ec0753274acc8097ed8203462) | 6 | [`kimi-code-v2.11.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/kimi-code-v2.11.1) |
 | **Qwen Code** (`qwen-code`) | [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | `Apache-2.0` | `v0.32.0` | [`7d4842bec5`](https://github.com/QwenLM/qwen-code/commit/7d4842bec52fc7aa13987cc30280516aeef780b4) | 13 | [`qwen-code-v0.32.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/qwen-code-v0.32.0) |
 
 ### Recent Archived Generations
 
 | Harness | Version | Upstream Tag | Commit Date | Source Archive | Release |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `kimi-code` | `v2.11.1` | `@moonshot-ai/kimi-code@2.11.1` | 2026-12-27 | 20.15 MB | [`kimi-code-v2.11.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/kimi-code-v2.11.1) |
 | `qwen-code` | `v0.32.0` | `v0.32.0` | 2026-12-26 | 132.21 MB + 1 npm | [`qwen-code-v0.32.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/qwen-code-v0.32.0) |
 | `pi` | `v1.12.0` | `v1.12.0` | 2026-12-25 | 24.93 MB + 4 npm | [`pi-v1.12.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.12.0) |
 | `qwen-code` | `v0.31.1` | `v0.31.1` | 2026-12-24 | 129.27 MB + 1 npm | [`qwen-code-v0.31.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/qwen-code-v0.31.1) |
@@ -49,7 +50,6 @@ Automated daily archival hub preserving **verbatim source snapshots, commit prov
 | `pi` | `v1.10.0` | `v1.10.0` | 2026-12-11 | 21.93 MB + 4 npm | [`pi-v1.10.0`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.10.0) |
 | `codex` | `v0.177.3` | `rust-v0.177.3` | 2026-12-11 | 23.93 MB + 1 npm | [`codex-v0.177.3`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/codex-v0.177.3) |
 | `codex` | `v0.177.2` | `rust-v0.177.2` | 2026-12-11 | 23.93 MB | [`codex-v0.177.2`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/codex-v0.177.2) |
-| `pi` | `v1.9.1` | `v1.9.1` | 2026-12-10 | 21.45 MB + 4 npm | [`pi-v1.9.1`](https://github.com/basionwang-bot/ai-harness-archive/releases/tag/pi-v1.9.1) |
 <!-- CATALOG_END -->
 
 ## Why Claude Code Is Not Mirrored Here (Compliance Note)
