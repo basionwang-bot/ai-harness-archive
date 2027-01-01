@@ -1,0 +1,31 @@
+{
+  "harnessId": "qwen-code",
+  "harnessName": "Qwen Code",
+  "vendor": "Alibaba Qwen",
+  "upstreamRepo": "QwenLM/qwen-code",
+  "upstreamUrl": "https://github.com/QwenLM/qwen-code",
+  "upstreamTag": "v0.36.0",
+  "upstreamReleaseUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+  "license": "Apache-2.0",
+  "version": "0.36.0",
+  "releaseTag": "qwen-code-v0.36.0",
+  "commitSha": "1e305e2c107652d3e00e93b84d9f92d07bcb7f5a",
+  "commitDate": "2027-01-01T14:03:45+08:00",
+  "archivedAt": "2027-01-01T11:35:29.969Z",
+  "sourceArchive": {
+    "filename": "qwen-code-v0.36.0-source.tar.gz",
+    "size": 146696875,
+    "sha256": "7035119e272f553eac1d5acc9d3a78d0ff5c0832af8e98e0e3c3362bc9d86881"
+  },
+  "npmPackages": [
+    {
+      "name": "@qwen-code/qwen-code",
+      "version": "0.36.0",
+      "archived": true,
+      "filename": "qwen-code-qwen-code-0.36.0.tgz",
+      "size": 49944367,
+      "sha256": "78ed72df6f7b33817304169bcfad9017b8f3360f909cb873c0a49aa19247ca87",
+      "npmIntegrity": "sha512-MVMd7upgNsRTQT3a4MduEAU/HVqjR4e4go0GYzJOF/NyB/rxEXZh3CI6b9ceDRSLeyO6m1G6eFiFvj69x7CKEg=="
+    }
+  ]
+}
